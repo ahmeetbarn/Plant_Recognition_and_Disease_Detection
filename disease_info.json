@@ -1,0 +1,380 @@
+{
+  "American Bollworm on Cotton": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "American bollworm / pamuk yeşilkurt benzeri zararı",
+    "summary": "Kozalar, tomurcuklar ve genç sürgünlerde beslenme zararı oluşturabilir.",
+    "actions": ["Zarar görmüş koza ve sürgünleri kontrol edin.", "Feromon tuzağı veya düzenli tarla sayımı ile yoğunluğu izleyin.", "Yoğunluk ekonomik eşik üzerindeyse yerel önerilere uygun biyolojik veya ruhsatlı insektisit mücadelesi uygulayın."],
+    "prevention": ["Hasat artıklarını temizleyin.", "Faydalı böcekleri koruyan entegre mücadele uygulayın.", "Aynı tarlada sürekli pamuk ekiminden kaçının."],
+    "note": "İlaçlama kararı için ekonomik zarar eşiği ve yerel ruhsat bilgisi dikkate alınmalıdır."
+  },
+  "Anthracnose on Cotton": {
+    "crop": "Pamuk",
+    "status": "Hasta",
+    "disease": "Antraknoz",
+    "summary": "Fungal kökenli leke ve çürüklük belirtileri yaprak, sap veya kozalarda görülebilir.",
+    "actions": ["Hastalıklı bitki artıklarını uzaklaştırın.", "Sık ekim ve aşırı nemi azaltın.", "Gerekirse ruhsatlı koruyucu fungisit programı için uzman görüşü alın."],
+    "prevention": ["Temiz tohum kullanın.", "Münavebe yapın.", "Tarlada iyi hava akışı sağlayın."],
+    "note": "Fungisit seçimi bölgeye ve ruhsat durumuna göre yapılmalıdır."
+  },
+  "Army worm": {
+    "crop": "Mısır / buğday / diğer tarla bitkileri",
+    "status": "Zararlı tespiti",
+    "disease": "Armyworm zararı",
+    "summary": "Larvalar yaprak dokusunu yiyerek hızlı yaprak kaybına neden olabilir.",
+    "actions": ["Bitkilerin göbek ve yaprak altlarını kontrol edin.", "Erken dönemde biyolojik mücadele seçeneklerini değerlendirin.", "Yoğun bulaşmada ruhsatlı insektisitleri etikete göre kullanın."],
+    "prevention": ["Yabancı otları yönetin.", "Düzenli tarla takibi yapın.", "Doğal düşmanları koruyun."],
+    "note": "Genç larva döneminde mücadele daha etkilidir."
+  },
+  "Bacterial Blight in Cotton": {
+    "crop": "Pamuk",
+    "status": "Hasta",
+    "disease": "Bakteriyel yanıklık",
+    "summary": "Yapraklarda su emmiş gibi lekeler ve damar sınırlı yanıklıklar görülebilir.",
+    "actions": ["Hastalıklı bitki artıklarını tarladan uzaklaştırın.", "Yağmurlama sulamadan kaçının.", "Bakırlı uygulamalar veya yerel öneriler için uzman desteği alın."],
+    "prevention": ["Temiz/sertifikalı tohum kullanın.", "Dayanıklı çeşit tercih edin.", "Münavebe ve tarla hijyeni uygulayın."],
+    "note": "Bakteriyel hastalıklarda tedavi sınırlıdır; koruma ve yayılımı azaltma esastır."
+  },
+  "Bacterial Blight in Rice": {
+    "crop": "Çeltik",
+    "status": "Hasta",
+    "disease": "Bakteriyel yaprak yanıklığı",
+    "summary": "Yaprak uçlarından başlayan sararma ve kuruma, uygun koşullarda hızlı yayılabilir.",
+    "actions": ["Azot gübrelemesini aşırıya kaçırmayın.", "Tarlada su yönetimini düzenleyin.", "Ağır bulaşmada yerel tarım danışmanından bölgesel mücadele önerisi alın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Temiz fide ve tohum kullanın.", "Bitki artıklarını ve gönüllü bitkileri yönetin."],
+    "note": "Çeltikte bakteriyel hastalık yönetiminde dayanıklı çeşit en güçlü adımdır."
+  },
+  "Brownspot": {
+    "crop": "Çeltik",
+    "status": "Hasta",
+    "disease": "Kahverengi yaprak lekesi",
+    "summary": "Yapraklarda oval kahverengi lekeler ve zayıf gelişimle ilişkilidir.",
+    "actions": ["Toprak besin dengesini kontrol edin.", "Hastalıklı artıkların tarlada kalmasını azaltın.", "Gerekiyorsa ruhsatlı fungisit için yerel öneri alın."],
+    "prevention": ["Dengeli gübreleme yapın.", "Kaliteli tohum kullanın.", "Tarlada stres koşullarını azaltın."],
+    "note": "Besin eksikliği ve stres hastalığı ağırlaştırabilir."
+  },
+  "Common Rust": {
+    "crop": "Mısır",
+    "status": "Hasta",
+    "disease": "Yaygın pas",
+    "summary": "Yapraklarda turuncu-kahverengi pas püstülleri görülür.",
+    "actions": ["Bulaşma erken ve yoğun ise uzmanla fungisit kararını değerlendirin.", "Ağır enfekteli bitki artıklarını yönetin.", "Bitkileri stres altında bırakmayın."],
+    "prevention": ["Dayanıklı hibrit seçin.", "Gönüllü mısır ve yabancı otları kontrol edin.", "Düzenli tarla gözlemi yapın."],
+    "note": "Birçok durumda dayanıklı çeşit en ekonomik çözümdür."
+  },
+  "Cotton Aphid": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Pamuk yaprak biti",
+    "summary": "Yaprak altında koloniler oluşturur, ballı madde ve kurumaya neden olabilir.",
+    "actions": ["Yaprak altlarında koloni yoğunluğunu sayın.", "Faydalı böcek varlığını kontrol edin.", "Eşik aşılırsa seçici ve ruhsatlı insektisit kullanın."],
+    "prevention": ["Aşırı azotlu gübrelemeden kaçının.", "Doğal düşmanları koruyun.", "Tarla kenarı yabancı otlarını yönetin."],
+    "note": "Gereksiz geniş etkili ilaçlama faydalıları azaltabilir."
+  },
+  "Flag Smut": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Sürme / flag smut",
+    "summary": "Yapraklarda siyah spor çizgileri ve gelişme geriliği görülebilir.",
+    "actions": ["Hastalıklı bitkileri ve artıkları azaltın.", "Bir sonraki ekimde tohum ilaçlaması planlayın.", "Yoğun tarlalarda münavebe uygulayın."],
+    "prevention": ["Sertifikalı tohum kullanın.", "Dayanıklı çeşit seçin.", "Tohum kaynaklı hastalıklara karşı uygun tohum uygulaması yapın."],
+    "note": "Bu hastalıkta koruyucu tohum yönetimi kritik önemdedir."
+  },
+  "Gray Leaf Spot": {
+    "crop": "Mısır",
+    "status": "Hasta",
+    "disease": "Gri yaprak lekesi",
+    "summary": "Damarlarla sınırlı gri-kahverengi dikdörtgen lezyonlar yaprak alanını azaltır.",
+    "actions": ["Yoğun bulaşmada fungisit kararını erken dönemde değerlendirin.", "Bitki artıklarını yönetin.", "Tarlada hava akışını ve bitki sağlığını iyileştirin."],
+    "prevention": ["Dayanıklı hibrit kullanın.", "Münavebe yapın.", "Sürekli mısır ve minimum toprak işlemede riski izleyin."],
+    "note": "Hastalık nemli ve sıcak koşullarda artar."
+  },
+  "Healthy Maize": {
+    "crop": "Mısır",
+    "status": "Sağlıklı",
+    "disease": "Belirgin hastalık yok",
+    "summary": "Model görselde belirgin hastalık belirtisi görmedi.",
+    "actions": ["Düzenli gözlem yapın.", "Sulama ve gübrelemeyi dengede tutun.", "Yeni lekeler oluşursa tekrar kontrol edin."],
+    "prevention": ["Dayanıklı hibrit seçin.", "Münavebe uygulayın.", "Tarla hijyenini koruyun."],
+    "note": "Tek fotoğraf kesin tanı değildir; bitkiyi birkaç gün izleyin."
+  },
+  "Healthy Wheat": {
+    "crop": "Buğday",
+    "status": "Sağlıklı",
+    "disease": "Belirgin hastalık yok",
+    "summary": "Model görselde belirgin hastalık belirtisi görmedi.",
+    "actions": ["Pas ve yaprak lekeleri için haftalık kontrol yapın.", "Dengeli gübreleme uygulayın.", "Stres belirtilerini takip edin."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Sertifikalı tohum tercih edin.", "Gönüllü buğdayı yönetin."],
+    "note": "Erken dönem hastalıklar fotoğrafta görünmeyebilir."
+  },
+  "Healthy cotton": {
+    "crop": "Pamuk",
+    "status": "Sağlıklı",
+    "disease": "Belirgin hastalık yok",
+    "summary": "Model görselde belirgin hastalık veya zararlı belirtisi görmedi.",
+    "actions": ["Yaprak altlarını zararlılar için izleyin.", "Sulama ve azot dengesini koruyun.", "Yeni lekeler için periyodik kontrol yapın."],
+    "prevention": ["Temiz tohum kullanın.", "Tarla hijyeni uygulayın.", "Faydalı böcekleri koruyun."],
+    "note": "Tek görsel kesin karar yerine ön tarama olarak kullanılmalıdır."
+  },
+  "Leaf Curl": {
+    "crop": "Pamuk",
+    "status": "Hasta",
+    "disease": "Yaprak kıvırcıklığı",
+    "summary": "Genellikle virüs ve beyazsinek ilişkili kıvrılma, damar kalınlaşması ve gelişme geriliği yapabilir.",
+    "actions": ["Beyazsinek yoğunluğunu kontrol edin.", "Ağır hasta bitkileri tarladan uzaklaştırın.", "Virüs için doğrudan tedavi olmadığından yayılımı azaltmaya odaklanın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Vektör böcekleri erken izleyin.", "Yabancı ot konukçularını temizleyin."],
+    "note": "Viral hastalıklarda fungisit işe yaramaz."
+  },
+  "Leaf smut": {
+    "crop": "Çeltik",
+    "status": "Hasta",
+    "disease": "Yaprak smutu",
+    "summary": "Yapraklarda koyu çizgi veya leke benzeri spor yapıları görülebilir.",
+    "actions": ["Hastalıklı artıkların yayılmasını azaltın.", "Dengeli gübreleme yapın.", "Yoğun bulaşmada uzman önerisiyle fungisit değerlendirin."],
+    "prevention": ["Temiz tohum kullanın.", "Münavebe ve tarla hijyeni uygulayın.", "Aşırı sık ekimden kaçının."],
+    "note": "Nemli koşullar hastalığı artırabilir."
+  },
+  "Mosaic sugarcane": {
+    "crop": "Şeker kamışı",
+    "status": "Hasta",
+    "disease": "Mozaik virüsü",
+    "summary": "Yaprakta açık-koyu yeşil mozaik desenleri ve gelişme geriliği oluşturur.",
+    "actions": ["Hasta bitkileri ve enfekteli çoğaltım materyalini uzaklaştırın.", "Aletleri temizleyin.", "Vektör yaprak bitlerini izleyin."],
+    "prevention": ["Hastalıksız fide/çelik kullanın.", "Dayanıklı çeşit tercih edin.", "Viral belirtili materyali çoğaltmayın."],
+    "note": "Viral hastalıkların doğrudan kimyasal tedavisi yoktur."
+  },
+  "RedRot sugarcane": {
+    "crop": "Şeker kamışı",
+    "status": "Hasta",
+    "disease": "Kırmızı çürüklük",
+    "summary": "Kamış dokusunda kırmızımsı çürüme, solma ve verim kaybı yapabilir.",
+    "actions": ["Hastalıklı kamışları söküp imha edin.", "Enfekteli tarladan çoğaltım materyali almayın.", "Yoğun bulaşmış alanlarda münavebe planlayın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Sağlıklı set/çelik kullanın.", "Tarla hijyeni ve drenajı iyileştirin."],
+    "note": "Kırmızı çürüklükte temiz dikim materyali çok önemlidir."
+  },
+  "RedRust sugarcane": {
+    "crop": "Şeker kamışı",
+    "status": "Hasta",
+    "disease": "Kırmızı pas",
+    "summary": "Yapraklarda kırmızı-kahverengi pas lezyonları görülebilir.",
+    "actions": ["Bulaşma yoğunluğunu izleyin.", "Ağır enfekteli yaprak ve artık yönetimi yapın.", "Gerekirse yerel fungisit önerisi alın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Hastalıksız dikim materyali seçin.", "Aşırı nemi ve sık dikimi azaltın."],
+    "note": "Pas hastalıklarında çeşit dayanıklılığı ana yönetim aracıdır."
+  },
+  "Rice Blast": {
+    "crop": "Çeltik",
+    "status": "Hasta",
+    "disease": "Çeltik yanıklığı / blast",
+    "summary": "Yaprakta iğ şeklinde lekeler, boğaz ve salkım enfeksiyonları ciddi kayıp yapabilir.",
+    "actions": ["Azot gübrelemesini dengeleyin.", "Erken belirtilerde uzman önerisiyle fungisit programı değerlendirin.", "Tarladaki su stresini azaltın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Temiz tohum kullanın.", "Sık ekim ve aşırı azottan kaçının."],
+    "note": "Blast hızlı yayılabilir; erken izleme önemlidir."
+  },
+  "Sugarcane Healthy": {
+    "crop": "Şeker kamışı",
+    "status": "Sağlıklı",
+    "disease": "Belirgin hastalık yok",
+    "summary": "Model görselde belirgin hastalık belirtisi görmedi.",
+    "actions": ["Yeni mozaik, pas veya çürüklük belirtilerini izleyin.", "Drenaj ve besleme dengesini koruyun.", "Sağlıklı çoğaltım materyali kullanmaya devam edin."],
+    "prevention": ["Dayanıklı çeşit seçin.", "Alet temizliği yapın.", "Hastalıklı materyali çoğaltmayın."],
+    "note": "Tek fotoğraf kesin tanı değildir."
+  },
+  "Tungro": {
+    "crop": "Çeltik",
+    "status": "Hasta",
+    "disease": "Tungro virüsü",
+    "summary": "Sararma, bodurluk ve verim kaybına yol açan viral bir hastalıktır.",
+    "actions": ["Hasta bitkileri erken dönemde uzaklaştırın.", "Yeşil yaprak piresi vektörünü izleyin.", "Tarladaki gönüllü çeltik ve yabancı otları yönetin."],
+    "prevention": ["Dayanıklı/toleranslı çeşit kullanın.", "Ekim zamanını bölgesel önerilere göre ayarlayın.", "Vektör yoğunluğunu düzenli takip edin."],
+    "note": "Virüs kaynaklı hastalıklarda doğrudan iyileştirici ilaç yoktur."
+  },
+  "Wheat Brown leaf Rust": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Kahverengi yaprak pası",
+    "summary": "Yapraklarda kahverengi pas püstülleri ve fotosentez kaybı yapar.",
+    "actions": ["Hastalık erken ve yaygınsa fungisit kararını uzmanla değerlendirin.", "Gönüllü buğdayı temizleyin.", "Hasat sonrası artık yönetimi yapın."],
+    "prevention": ["Dayanıklı çeşit seçin.", "Bölgesel pas uyarılarını takip edin.", "Dengeli gübreleme yapın."],
+    "note": "Pas mücadelesinde doğru zamanlama verim için önemlidir."
+  },
+  "Wheat Stem fly": {
+    "crop": "Buğday",
+    "status": "Zararlı tespiti",
+    "disease": "Buğday sap sineği",
+    "summary": "Larvalar sap içinde beslenerek zayıflama ve başak/verim kaybı yapabilir.",
+    "actions": ["Sap kesitlerinde larva ve boşalma belirtilerini kontrol edin.", "Yoğunluk yüksekse yerel entegre mücadele önerilerini uygulayın.", "Hasat sonrası sap ve artık yönetimi yapın."],
+    "prevention": ["Uygun ekim zamanı seçin.", "Münavebe yapın.", "Gönüllü buğdayı yok edin."],
+    "note": "Sap içi zararlılarda erken izleme önemlidir."
+  },
+  "Wheat aphid": {
+    "crop": "Buğday",
+    "status": "Zararlı tespiti",
+    "disease": "Buğday yaprak biti",
+    "summary": "Bitki özsuyu emer; virüs taşıyabilir ve başakta kalite/verim kaybı yapabilir.",
+    "actions": ["Koloni yoğunluğunu ve faydalı böcekleri kontrol edin.", "Eşik aşılırsa seçici ruhsatlı insektisit kullanın.", "Stresli bitkileri destekleyin."],
+    "prevention": ["Gönüllü tahılları temizleyin.", "Aşırı azottan kaçının.", "Faydalı böcekleri koruyun."],
+    "note": "Faydalı böcekler çoğu zaman popülasyonu baskılar."
+  },
+  "Wheat black rust": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Kara pas / sap pası",
+    "summary": "Sap ve yaprak kınında koyu pas püstülleri oluşturur; uygun koşullarda ciddi kayıp yapabilir.",
+    "actions": ["Erken dönemde yaygınsa fungisit zamanlamasını uzmanla değerlendirin.", "Gönüllü buğdayı yok edin.", "Bölgesel pas uyarılarını takip edin."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Sertifikalı tohum tercih edin.", "Alternatif konukçu ve gönüllü bitki yönetimi yapın."],
+    "note": "Kara pas hızlı ilerleyebilir; gecikmeyin."
+  },
+  "Wheat leaf blight": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Yaprak yanıklığı",
+    "summary": "Yapraklarda kahverengi lekeler ve kuruma ile fotosentez alanını azaltır.",
+    "actions": ["Hastalıklı artıkların birikimini azaltın.", "Yoğun bulaşmada fungisit kararını değerlendirin.", "Dengeli besleme ve sulama uygulayın."],
+    "prevention": ["Münavebe yapın.", "Dayanıklı çeşit seçin.", "Sık ekimden kaçının."],
+    "note": "Yaprak hastalıkları nemli havalarda artar."
+  },
+  "Wheat mite": {
+    "crop": "Buğday",
+    "status": "Zararlı tespiti",
+    "disease": "Buğday akarı",
+    "summary": "Yapraklarda sararma, gümüşi görünüm ve zayıf gelişme yapabilir.",
+    "actions": ["Yaprak yüzeyinde akar belirtisi kontrol edin.", "Kurak/stresli koşulları azaltın.", "Yoğunluk yüksekse yerel ruhsatlı akarisit/insektisit önerisi alın."],
+    "prevention": ["Gönüllü buğdayı temizleyin.", "Tarla kenarı konukçuları yönetin.", "Düzenli gözlem yapın."],
+    "note": "Bazı akarlar virüs taşıyabilir."
+  },
+  "Wheat powdery mildew": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Külleme",
+    "summary": "Yapraklarda beyaz unumsu tabaka oluşturur; sık ve nemli alanlarda artar.",
+    "actions": ["Sık ekim ve aşırı azotu azaltın.", "Erken yoğun bulaşmada fungisit değerlendirin.", "Alt yapraklardan başlayarak yayılımı takip edin."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Dengeli gübreleme yapın.", "Hava akışını artıracak ekim sıklığı seçin."],
+    "note": "Külleme kapalı ve nemli mikroklimada hızlanır."
+  },
+  "Wheat scab": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Başak yanıklığı / scab",
+    "summary": "Başakta beyazlaşma, dane kalitesi düşüşü ve mikotoksin riski oluşturabilir.",
+    "actions": ["Başaklanma döneminde risk varsa uzmanla fungisit zamanlamasını değerlendirin.", "Hastalıklı ürünleri ayrı değerlendirin.", "Hasat sonrası dane kalite ve toksin riskini kontrol edin."],
+    "prevention": ["Münavebe yapın.", "Mısır artıkları gibi kaynakları yönetin.", "Toleranslı çeşit seçin."],
+    "note": "Gıda/yem güvenliği açısından uzman kontrolü önemlidir."
+  },
+  "Wheat Yellow Rust": {
+    "crop": "Buğday",
+    "status": "Hasta",
+    "disease": "Sarı pas",
+    "summary": "Yapraklarda sarı-turuncu çizgisel püstüller oluşturur ve serin-nemli koşullarda hızla yayılır.",
+    "actions": ["Erken yayılımda fungisit kararını geciktirmeyin.", "Bölgesel pas uyarılarını takip edin.", "Ağır enfekteli alanları yakından izleyin."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Gönüllü buğdayı yok edin.", "Dengeli azot uygulayın."],
+    "note": "Sarı pas salgınlarında erken müdahale önemlidir."
+  },
+  "Wilt": {
+    "crop": "Pamuk / tarla bitkisi",
+    "status": "Hasta",
+    "disease": "Solgunluk",
+    "summary": "Kök veya iletim demeti kaynaklı solgunluk, sararma ve gelişme geriliği görülebilir.",
+    "actions": ["Kök ve gövde kesitlerinde renk değişimi kontrol edin.", "Ağır hasta bitkileri uzaklaştırın.", "Drenajı iyileştirin ve kök stresini azaltın."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Münavebe uygulayın.", "Temiz fide/tohum ve sağlıklı toprak yönetimi sağlayın."],
+    "note": "Solgunluk etmeni değişebilir; kesin tanı için laboratuvar gerekebilir."
+  },
+  "Yellow Rust Sugarcane": {
+    "crop": "Şeker kamışı",
+    "status": "Hasta",
+    "disease": "Sarı pas",
+    "summary": "Yapraklarda sarımsı pas lekeleri ve erken yaprak yaşlanması görülebilir.",
+    "actions": ["Bulaşma yoğunluğunu düzenli izleyin.", "Ağır enfekteli yaprak/artık yönetimi yapın.", "Yerel uzman önerisiyle fungisit değerlendirin."],
+    "prevention": ["Dayanıklı çeşit kullanın.", "Hastalıksız dikim materyali seçin.", "Sık dikim ve aşırı nemden kaçının."],
+    "note": "Pas hastalıklarında dayanıklı çeşit sürdürülebilir çözümdür."
+  },
+  "Bollrot on Cotton": {
+    "crop": "Pamuk",
+    "status": "Hasta",
+    "disease": "Koza çürüklüğü",
+    "summary": "Kozalarda çürüme, renk değişimi ve lif kalitesi kaybı oluşturur.",
+    "actions": ["Çürük kozaları ve bitki artıklarını azaltın.", "Bitki sıklığı ve hava akışını iyileştirin.", "Nemli dönemlerde koruyucu strateji için uzman önerisi alın."],
+    "prevention": ["Aşırı sulamadan kaçının.", "Dengeli gübreleme yapın.", "Zararlı giriş yaralarını azaltın."],
+    "note": "Koza çürüklüğü birden fazla etmenle ilişkili olabilir."
+  },
+  "Bollworm on Cotton": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Koza kurdu",
+    "summary": "Larvalar tomurcuk ve kozaya girerek doğrudan ürün kaybı yapar.",
+    "actions": ["Kozalarda giriş deliği ve larva kontrolü yapın.", "Feromon tuzaklarıyla uçuşu takip edin.", "Eşik aşılırsa uygun biyolojik/kimyasal mücadele uygulayın."],
+    "prevention": ["Hasat artıklarını yönetin.", "Faydalı böcekleri koruyun.", "Düzenli tarla sayımı yapın."],
+    "note": "Mücadele en etkili genç larva dönemindedir."
+  },
+  "Cotton mealy bug": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Unlu bit",
+    "summary": "Pamuksu beyaz koloniler özsu emerek zayıflama ve ballı madde oluşturur.",
+    "actions": ["Bulaşık sürgünleri erken dönemde temizleyin.", "Karınca ve yabancı ot yönetimi yapın.", "Yoğun bulaşmada seçici ruhsatlı insektisit değerlendirin."],
+    "prevention": ["Temiz fide/tohum ve tarla hijyeni sağlayın.", "Faydalı böcekleri koruyun.", "Aşırı azottan kaçının."],
+    "note": "Koloniler korunaklı bölgelerde saklanabilir; kapsamlı kontrol gerekir."
+  },
+  "Cotton whitefly": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Beyazsinek",
+    "summary": "Özsu emme, ballı madde ve virüs taşımayla zarar oluşturabilir.",
+    "actions": ["Yaprak altındaki ergin ve nimfleri izleyin.", "Sarı yapışkan tuzaklarla takip yapın.", "Eşik aşılırsa direnç yönetimine uygun ruhsatlı ürün kullanın."],
+    "prevention": ["Yabancı ot konukçularını yönetin.", "Aşırı azot kullanmayın.", "Faydalıları koruyan seçici mücadele yapın."],
+    "note": "Beyazsinek, yaprak kıvırcıklığı gibi viral sorunları yayabilir."
+  },
+  "Maize ear rot": {
+    "crop": "Mısır",
+    "status": "Hasta",
+    "disease": "Koçan çürüklüğü",
+    "summary": "Koçanda küf ve çürüme, kalite kaybı ve mikotoksin riski oluşturabilir.",
+    "actions": ["Zarar görmüş koçanları ayırın.", "Hasat ve kurutmayı geciktirmeyin.", "Yem/gıda kullanımında toksin riski için analiz düşünün."],
+    "prevention": ["Dayanıklı hibrit seçin.", "Böcek zararını azaltın.", "Hasat sonrası hızlı ve doğru kurutma yapın."],
+    "note": "Mikotoksin riski insan ve hayvan sağlığı açısından önemlidir."
+  },
+  "Maize fall armyworm": {
+    "crop": "Mısır",
+    "status": "Zararlı tespiti",
+    "disease": "Güz tırtılı",
+    "summary": "Bitki göbeğinde beslenerek delikler, dışkı ve büyüme geriliği oluşturur.",
+    "actions": ["Bitki göbeğini düzenli kontrol edin.", "Genç larva döneminde biyolojik/ruhsatlı mücadele uygulayın.", "Ağır zarar görmüş alanlarda yoğunluğu kayıt altına alın."],
+    "prevention": ["Erken izleme yapın.", "Faydalı böcekleri koruyun.", "Ekim zamanı ve münavebeyi bölgesel önerilere göre planlayın."],
+    "note": "Larva büyüdükçe kontrol zorlaşır."
+  },
+  "Maize stem borer": {
+    "crop": "Mısır",
+    "status": "Zararlı tespiti",
+    "disease": "Mısır sap kurdu",
+    "summary": "Sap içinde galeri açarak kırılma, zayıflama ve verim kaybı yapabilir.",
+    "actions": ["Saplarda giriş deliği ve talaş/dışkı belirtisi arayın.", "Yoğunluk yüksekse erken larva döneminde mücadele planlayın.", "Hasat sonrası sap artıklarını yönetin."],
+    "prevention": ["Münavebe yapın.", "Bitki artıklarını parçalayın veya uygun şekilde yönetin.", "Dayanıklı/toleranslı hibritleri tercih edin."],
+    "note": "Sap içine girdikten sonra kimyasal mücadele etkisi azalır."
+  },
+  "Pink bollworm in cotton": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Pembe kurt",
+    "summary": "Kozada beslenerek lif ve tohum kalitesini düşürür.",
+    "actions": ["Koza örneklemesi yapın.", "Feromon tuzaklarıyla uçuşu izleyin.", "Hasat sonrası bulaşık koza ve artık yönetimi uygulayın."],
+    "prevention": ["Erken ve temiz hasat yapın.", "Tarla artıklarını imha edin.", "Bölgesel entegre mücadele takvimine uyun."],
+    "note": "Popülasyonu düşürmede hasat sonrası hijyen çok etkilidir."
+  },
+  "Red cotton bug": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Kırmızı pamuk böceği",
+    "summary": "Tohum ve kozalarda emgi zararı, kalite düşüşü ve leke oluşturabilir.",
+    "actions": ["Koza ve tohum çevresinde böcek yoğunluğunu kontrol edin.", "Bulaşık artık ve yabancı otları temizleyin.", "Yoğunluk yüksekse yerel ruhsatlı mücadele önerisi alın."],
+    "prevention": ["Hasat artıklarını azaltın.", "Tarla kenarı konukçuları yönetin.", "Düzenli örnekleme yapın."],
+    "note": "Gereksiz ilaçlama doğal dengeyi bozabilir."
+  },
+  "Thrips on Cotton": {
+    "crop": "Pamuk",
+    "status": "Zararlı tespiti",
+    "disease": "Trips zararı",
+    "summary": "Genç yapraklarda gümüşi lekeler, kıvrılma ve gelişme geriliği yapabilir.",
+    "actions": ["Genç bitkilerde yaprak içlerini kontrol edin.", "Yoğunluk ve bitki gelişimine göre mücadele kararı alın.", "Gerekirse seçici ruhsatlı ürün kullanın."],
+    "prevention": ["Erken dönem düzenli gözlem yapın.", "Stres koşullarını azaltın.", "Faydalı böcekleri koruyun."],
+    "note": "Genç pamuk döneminde zarar daha önemlidir."
+  }
+}

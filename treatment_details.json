@@ -1,0 +1,296 @@
+{
+  "American Bollworm on Cotton": {
+    "diagnosis": "Pamukta tarak, cicek ve kozada delik, larva diski ve icten yenmis doku aranir. Tek fotografa bakarak kesin yogunluk karari verilmez; mutlaka bitki uzerinde sayim yapilir.",
+    "immediate": ["Tarladan 20-30 bitkiyi farkli noktalardan kontrol edin.", "Delikli koza/taraklari acip larva var mi bakın.", "Az sayida bitkide ise yumurta ve kucuk larvalari elle uzaklastirin."],
+    "treatment": ["Feromon tuzagi ile ergin ucusunu izleyin.", "Kucuk larva doneminde Bacillus thuringiensis veya uygun biyolojik cozumler daha etkilidir.", "Ekonomik zarar esigi asilmis ise yalnizca pamukta ruhsatli insektisit kullanin; etiket dozu ve hasat araligina uyun."],
+    "prevention": ["Hasat sonrasi bitki artiklarini yok edin.", "Faydali bocekleri korumak icin gereksiz genis etkili ilaclamadan kacinin.", "Mumkunse munavebe ve tuzak bitki uygulayin."],
+    "warning": "Kozaya girmis buyuk larvalarda ilac etkisi dusuk olur; karar icin saha sayimi gerekir."
+  },
+  "Anthracnose on Cotton": {
+    "diagnosis": "Yaprak, sap veya kozada koyu renkli cokuk lekeler, nemli havada pembe-turuncu sporlanma gorulebilir.",
+    "immediate": ["Hastalikli yaprak, koza ve bitki artiklarini tarladan uzaklastirin.", "Yagmur/ustten sulama sonrasi tarlaya girisi azaltin.", "Bulasik alanlari isaretleyip yayilimi takip edin."],
+    "treatment": ["Erken donemde koruyucu fungisitler daha basarilidir; belirtiler ilerledikten sonra tamamen iyilestirme beklenmez.", "Bakirli veya pamukta ruhsatli fungisit secimi icin yerel ziraat uzmani onerisi alin.", "Sik ekim ve fazla nemi azaltarak hastalik basincini dusurun."],
+    "prevention": ["Sertifikali ve temiz tohum kullanin.", "Pamuk disi bitkilerle munavebe yapin.", "Hasat sonrasi artiklari parcala/gom veya tarladan uzaklastir."],
+    "warning": "Fungal lekelerde yanlis fungisit kullanimi hem masraf hem direnç riski olusturur."
+  },
+  "Army worm": {
+    "diagnosis": "Yaprak kenarlarinda yenikler, bitki gobeginde diski ve gece beslenen tirtil belirtileri aranir.",
+    "immediate": ["Sabah erken veya aksam bitki gobeklerini kontrol edin.", "Kucuk alanda larvalari elle toplayip imha edin.", "Yabanci otlu alanlari temizleyin."],
+    "treatment": ["Mucadele en etkili kucuk larva donemindedir.", "Biyolojik secenekler ve faydali bocekleri koruyan urunler onceliklidir.", "Yogunluk esigi asilirsa ilgili bitkide ruhsatli insektisit kullanin."],
+    "prevention": ["Erken ekim ve duzenli tarla gozlemi yapin.", "Tarlada surekli yesil konukcu kalmasini azaltin.", "Faydali bocekler icin tarla kenari habitatini koruyun."],
+    "warning": "Buyuk larvalar daha zor kontrol edilir; gecikmeyin."
+  },
+  "Bacterial Blight in Cotton": {
+    "diagnosis": "Damarlarla sinirli, su emmis gibi koyu lekeler ve yaprakta acili yanikliklar tipiktir.",
+    "immediate": ["Ustten sulamayi durdurun veya azaltin.", "Islak bitkiye temas ve ekipman gecisini sinirlayin.", "Cok bulasik bitki artiklarini uzaklastirin."],
+    "treatment": ["Bakteriyel hastalikta mevcut leke iyilesmez; amac yayilimi durdurmaktir.", "Bakirli urunler koruyucu olabilir fakat tek basina yeterli degildir.", "Azot fazlaligindan kacinip bitkiyi dengeli besleyin."],
+    "prevention": ["Temiz/sertifikali tohum kullanin.", "Dayanikli cesit secin.", "Ekipman temizligi, munavebe ve artik yonetimi uygulayin."],
+    "warning": "Fungisitler bakteriyi tedavi etmez; hastalik tipini dogrulamak onemlidir."
+  },
+  "Bacterial Blight in Rice": {
+    "diagnosis": "Celtikte yaprak ucundan baslayan sararma-kuruma, dalgali kenar ve hizli yaprak yanikligi gorulebilir.",
+    "immediate": ["Fazla azot uygulamasini durdurun.", "Tarlada gereksiz su hareketini ve bitki yaralanmasini azaltin.", "Bulasik alanlardan saglam alana ekipman tasimayin."],
+    "treatment": ["Kimyasal tedavi sinirlidir; yonetim dayanıklı cesit, dengeli gubreleme ve hijyene dayanir.", "Siddetli bulasma varsa yerel tarim biriminden bolgeye uygun oneriyi alin.", "Bitki stresini azaltmak icin su seviyesini dengeli tutun."],
+    "prevention": ["Dayanikli cesit ve temiz fide kullanin.", "Asiri azot ve sik ekimden kacinin.", "Hasat artigini ve gonullu bitkileri yonetin."],
+    "warning": "Bakteriyel yaniklikta 'iyilestirme' degil yayilimi azaltma hedeflenir."
+  },
+  "Brownspot": {
+    "diagnosis": "Celtikte oval kahverengi lekeler, gri merkez ve zayif bitki gelisimi gorulebilir.",
+    "immediate": ["Toprak besin noksanligi ihtimalini kontrol edin.", "Su stresini azaltin.", "Cok lekeli yapraklari ve artıkları yonetin."],
+    "treatment": ["Dengeli N-P-K, ozellikle potasyum ve silisyum dengesi hastalik siddetini azaltabilir.", "Tohum kaynakli bulasma icin sonraki ekimde tohum uygulamasi planlayin.", "Siddetli erken bulasmada celtikte ruhsatli fungisit icin uzman onerisi alin."],
+    "prevention": ["Sertifikali tohum kullanin.", "Tarlayi besin ve su stresi altinda birakmayin.", "Artik ve yabanci ot yonetimi yapin."],
+    "warning": "Brown spot cogu zaman bitki stresiyle agirlasir; sadece ilaclama yeterli olmayabilir."
+  },
+  "Common Rust": {
+    "diagnosis": "Misir yapraginda turuncu-kahverengi, elle silinince toz gibi gelebilen pas pustulleri gorulur.",
+    "immediate": ["Alt ve orta yapraklarda pustu yogunlugunu kontrol edin.", "Hastalik erken donemde yukari yapraklara cikiyorsa not alin.", "Bitki stresini azaltin."],
+    "treatment": ["Dayanikli hibrit en etkili yontemdir.", "Erken ve yaygin bulasmada misirda ruhsatli fungisit ekonomik olarak degerlendirilebilir.", "Fungisit kullanilacaksa farkli etki mekanizmalarini donusumlu kullanin."],
+    "prevention": ["Dayanikli hibrit secin.", "Gonullu misir ve yabanci otlari temizleyin.", "Ayni alanda surekli misir ekiminden kacinmaya calisin."],
+    "warning": "Gec donemde hafif pas genellikle ekonomik ilaclama gerektirmeyebilir."
+  },
+  "Cotton Aphid": {
+    "diagnosis": "Yaprak altinda kucuk yesil/siyah bireyler, kivrilma, balli madde ve kararma gorulebilir.",
+    "immediate": ["Yaprak altlarinda koloni sayimi yapin.", "Ugur bocegi, parazitoit ve lacewing gibi faydalilari kontrol edin.", "Cok bulasik yapraklari kucuk alanda uzaklastirin."],
+    "treatment": ["Faydali bocek varsa hemen genis etkili ilaclamaya gitmeyin.", "Esik asilmis ise secici, pamukta ruhsatli insektisit kullanin.", "Balli madde ve kurum icin bitkiyi toz/stres altinda birakmayin."],
+    "prevention": ["Asiri azottan kacinın.", "Yabanci ot konukcularini yonetin.", "Direnc gelismemesi icin ayni etken maddeyi tekrarlamayın."],
+    "warning": "Gereksiz ilaclama yaprak biti patlamasini artirabilir cunku faydalilari oldurur."
+  },
+  "Flag Smut": {
+    "diagnosis": "Bugday yaprak ve saplarinda siyah spor cizgileri, bitkide bodurluk ve basak cikisinda sorun gorulebilir.",
+    "immediate": ["Hastalikli alanlari isaretleyin.", "Bu tarladan tohumluk ayirmayin.", "Bitki artigi tasinmasini azaltin."],
+    "treatment": ["Mevcut bitkide tedavi sinirlidir; ana mucadele sonraki ekim icindir.", "Tohum ilaclamasi ve sertifikali tohum kullanimi planlayin.", "Bulasmis tarlada munavebe uygulayin."],
+    "prevention": ["Dayanikli cesit secin.", "Temiz tohum kullanin.", "Ekim oncesi tohum kaynakli hastalik programi uygulayin."],
+    "warning": "Flag smut icin yaprak uzerine sonradan uygulama genelde yeterli cozum degildir."
+  },
+  "Gray Leaf Spot": {
+    "diagnosis": "Misir yapraginda damarlarla sinirli dikdortgen gri-kahverengi lekeler gorulur.",
+    "immediate": ["Lekelerin alt yapraktan ust yapraklara cikisini izleyin.", "Sulama ile yaprak islakligini uzatmayin.", "Tarla gecmisinde surekli misir varsa riski yuksek kabul edin."],
+    "treatment": ["Erken donemde ust yapraklar risk altindaysa fungisit ekonomik olabilir.", "Bitki artigini azaltmak icin munavebe ve artik yonetimi uygulayin.", "Hastaligi tamamen yok etmek yerine yaprak alanini korumaya odaklanin."],
+    "prevention": ["Dayanikli hibrit secin.", "En az bir yil misir disi munavebe yapin.", "Minimum toprak islemede hastalik gecmisi varsa daha yakin takip yapin."],
+    "warning": "Fungisit karari hastaligin donemi, hibrit hassasiyeti ve hava kosullarina gore verilmelidir."
+  },
+  "Healthy Maize": {
+    "diagnosis": "Model belirgin hastalik/zararli belirtisi gormedi.",
+    "immediate": ["Ayni bitkiden daha net bir yaprak ve genel bitki fotografi cekin.", "Yeni leke, delik veya sararma olup olmadigini 3-5 gun izleyin."],
+    "treatment": ["Tedavi gerekmez; rutin bakim devam eder.", "Sulama ve gubrelemeyi asiriya kacirmayin."],
+    "prevention": ["Dayanikli hibrit, munavebe ve tarla hijyeni uygulayin.", "Haftalik gozlem yapin."],
+    "warning": "Saglikli tahmin kesin laboratuvar tani degildir."
+  },
+  "Healthy Wheat": {
+    "diagnosis": "Model belirgin bugday hastaligi/zararlisi belirtisi gormedi.",
+    "immediate": ["Pas, kulleme ve yaprak lekeleri icin alt-orta yapraklari kontrol edin.", "Gerekirse farkli acilardan fotograf cekin."],
+    "treatment": ["Tedavi gerekmez; bitki besleme ve sulama dengesi korunur."],
+    "prevention": ["Dayanikli cesit ve sertifikali tohum kullanin.", "Gonullu bugdayi temizleyin.", "Bolgesel pas uyarilarini takip edin."],
+    "warning": "Erken enfeksiyonlar tek fotografta gorunmeyebilir."
+  },
+  "Healthy cotton": {
+    "diagnosis": "Model belirgin pamuk hastaligi veya zararlisi belirtisi gormedi.",
+    "immediate": ["Yaprak altlarini yaprak biti, beyazsinek ve trips icin kontrol edin.", "Tarak ve kozada delik var mi bakin."],
+    "treatment": ["Tedavi gerekmez; gereksiz ilaclama yapmayin.", "Stres yonetimi ve duzenli gozlem yeterlidir."],
+    "prevention": ["Temiz tohum, tarla hijyeni ve faydali bocekleri koruyan IPM uygulayin."],
+    "warning": "Saglikli tahmin, zararlilarin dusuk yogunlukta olmadigi anlamina gelmez."
+  },
+  "Leaf Curl": {
+    "diagnosis": "Pamukta yaprak kivrilmasi, damar kalinlasmasi ve bodurluk genellikle virus-vektor iliskisine isaret eder.",
+    "immediate": ["Beyazsinek yogunlugunu yaprak altinda kontrol edin.", "Cok siddetli hasta bitkileri erken donemde uzaklastirin.", "Yabanci ot konukcularini temizleyin."],
+    "treatment": ["Virusun dogrudan tedavisi yoktur; vektor kontrolu ve yayilimi azaltma esastir.", "Beyazsinek esigi asilirsa secici ruhsatli insektisit kullanin.", "Yeni dikimde dayanikli/toleransli cesit secin."],
+    "prevention": ["Temiz fide/tohum kullanin.", "Beyazsinegi erken izleyin.", "Ekim zamanini bolgesel vektor baskisina gore planlayin."],
+    "warning": "Fungisit viral yaprak kivircikligini iyilestirmez."
+  },
+  "Leaf smut": {
+    "diagnosis": "Celtik yapraklarinda koyu, smut benzeri cizgi veya lekeler gorulebilir.",
+    "immediate": ["Hastalikli artigin yayilmasini azaltin.", "Tarlada asiri siklik ve nemi azaltin.", "Besleme dengesini kontrol edin."],
+    "treatment": ["Mevcut enfeksiyon tamamen geri cevrilmez.", "Siddetli durumda celtikte ruhsatli fungisit icin uzman onerisi alin.", "Sonraki sezon tohum ve tarla hijyeni onceliklidir."],
+    "prevention": ["Temiz tohum kullanin.", "Munavebe ve artik yonetimi yapin.", "Asiri azottan kacinın."],
+    "warning": "Kesin tani icin benzer yaprak lekesi hastaliklariyla karistirilmamalidir."
+  },
+  "Mosaic sugarcane": {
+    "diagnosis": "Seker kamisinda yaprakta acik-koyu yesil mozaik desenleri ve gelisme geriligi gorulur.",
+    "immediate": ["Belirgin hasta bitkileri isaretleyin ve cogaltim materyali olarak kullanmayin.", "Aletleri ve kesim ekipmanini temizleyin.", "Yaprak biti vektorlerini izleyin."],
+    "treatment": ["Viral hastalikta kimyasal tedavi yoktur.", "Hasta ocaklari sokup yok etmek yayilimi azaltir.", "Vektor yogunlugu yuksekse ruhsatli ve secici mucadele uygulanir."],
+    "prevention": ["Hastaliksiz set/culm kullanin.", "Dayanikli/toleransli cesit secin.", "Bulasik tarladan dikim materyali almayin."],
+    "warning": "Mozaikli bitkiden alinan dikim materyali hastaligi tasir."
+  },
+  "RedRot sugarcane": {
+    "diagnosis": "Seker kamisinda solma, kamis icinde kirmizi renklenme ve curume gorulebilir.",
+    "immediate": ["Hastalikli ocaklari sokup tarladan uzaklastirin.", "Bu bitkilerden dikim materyali almayin.", "Drenaj sorununu kontrol edin."],
+    "treatment": ["Mevcut hasta kamis iyilesmez; kaynak bitkileri ortadan kaldirin.", "Bulasik alanda munavebe ve dayanıklı cesit planlayin.", "Dikim materyali icin uygun sicak su/yerel on islemleri uzmanla degerlendirin."],
+    "prevention": ["Hastaliksiz set kullanin.", "Dayanikli cesit secin.", "Tarla hijyeni ve iyi drenaj saglayin."],
+    "warning": "Kirmizi curuk dikim materyaliyle hizla tasinabilir."
+  },
+  "RedRust sugarcane": {
+    "diagnosis": "Yapraklarda kirmizi-kahverengi pas lekeleri ve pustu benzeri yapilar gorulur.",
+    "immediate": ["Hastaligin yeni yapraklara yayilip yayilmadigini izleyin.", "Asiri nem ve sik dikim etkisini azaltin.", "Bulasik yaprak artiklarini yonetin."],
+    "treatment": ["Dayanikli cesit en temel cozumdur.", "Siddetli erken bulasmada ruhsatli fungisit icin yerel oneriyi alin.", "Bitkiyi besin ve su stresi altinda birakmayin."],
+    "prevention": ["Hastaliksiz dikim materyali kullanin.", "Dayanikli cesit secin.", "Sik ve havasiz dikimden kacinın."],
+    "warning": "Pas hastaliklarinda tekrar eden ayni fungisit direnc riskini artirir."
+  },
+  "Rice Blast": {
+    "diagnosis": "Celtikte ig seklinde gri merkezli lekeler, bogaz yanikligi veya salkimda kuruma gorulebilir.",
+    "immediate": ["Fazla azot uygulamasini durdurun.", "Su stresini azaltin.", "Erken leke doneminde yayilimi takip edin."],
+    "treatment": ["Erken donemde ve risk yuksekse celtikte ruhsatli fungisit programi uygulanabilir.", "Azot dozunu bolerek ve dengeli vererek hastalik basincini azaltin.", "Bogaz/salkim donemi riskliyse uzman onerisiyle koruyucu uygulama planlayin."],
+    "prevention": ["Dayanikli cesit kullanin.", "Temiz tohum kullanin.", "Sik ekim, asiri azot ve susuz kalma stresinden kacinın."],
+    "warning": "Blast uygun havada hizli yayilir; gec kalinan uygulama verimi korumayabilir."
+  },
+  "Sugarcane Healthy": {
+    "diagnosis": "Model seker kamisinda belirgin hastalik belirtisi gormedi.",
+    "immediate": ["Mozaik, pas ve curume belirtisi icin yeni yaprak ve saplari kontrol edin."],
+    "treatment": ["Tedavi gerekmez; saglikli dikim materyali ve dengeli bakima devam edin."],
+    "prevention": ["Alet temizligi, hastaliksiz set ve dayanikli cesit kullanin."],
+    "warning": "Tek fotograf kok/sap ici curukleri gostermeyebilir."
+  },
+  "Tungro": {
+    "diagnosis": "Celtikte sararma-turunculasma, bodurluk ve az kardeslenme gorulebilir; yaprak piresi vektor olabilir.",
+    "immediate": ["Hasta bitkileri erken donemde sokup uzaklastirin.", "Yesil yaprak piresi yogunlugunu izleyin.", "Gonullu celtik ve yabanci otlari temizleyin."],
+    "treatment": ["Virusun tedavisi yoktur; hasta kaynak ve vektor azaltılır.", "Vektor esigi asilirsa ruhsatli ve secici insektisit kullanilir.", "Ekim zamanini bolgesel tungro riskine gore ayarlayin."],
+    "prevention": ["Dayanikli/toleransli cesit kullanin.", "Senkronize ekim ve tarla hijyeni uygulayin.", "Hastalikli fideden kacinin."],
+    "warning": "Tungroda fungisit kullanmak cozum degildir."
+  },
+  "Wheat Brown leaf Rust": {
+    "diagnosis": "Bugday yapraklarinda kahverengi-turuncu daginik pas pustulleri gorulur.",
+    "immediate": ["Hastalik bayrak yapraga yaklasiyor mu kontrol edin.", "Bolgesel pas uyarilarini takip edin.", "Gonullu bugday alanlarini temizleyin."],
+    "treatment": ["Erken ve yaygin bulasmada bugdayda ruhsatli fungisit ekonomik olabilir.", "Fungisit en cok bayrak yaprak korunurken fayda saglar.", "Besleme ve sulama stresini azaltin."],
+    "prevention": ["Dayanikli cesit secin.", "Sertifikali tohum kullanin.", "Ayni hassas cesidi surekli ekmeyin."],
+    "warning": "Pas turleri karisabilir; sari/kara/yaprak pas ayrimi onemlidir."
+  },
+  "Wheat Stem fly": {
+    "diagnosis": "Sap icinde larva, kuruyan merkezi surgun veya zayif basak belirtileri gorulebilir.",
+    "immediate": ["Saplari keserek larva/galeri kontrolu yapin.", "Bulasik bitki artiklarini azaltin.", "Erken donem yogunlugunu kaydedin."],
+    "treatment": ["Sap icine girdikten sonra kimyasal etki dusuktur.", "Erken donemde ve esik asilmis ise ruhsatli urun uzman onerisiyle kullanilir.", "Hasat sonrasi sap artigi yonetimi yapin."],
+    "prevention": ["Munavebe ve uygun ekim zamani uygulayin.", "Gonullu bugdayi temizleyin.", "Artik yonetimiyle kislayan populasyonu azaltin."],
+    "warning": "Goruntu tahmini zararlının sap icindeki durumunu tek basina dogrulamaz."
+  },
+  "Wheat aphid": {
+    "diagnosis": "Yaprak/sapak uzerinde koloni, balli madde ve bazen virus belirtisi gorulebilir.",
+    "immediate": ["Koloni sayimi ve faydali bocek kontrolu yapin.", "Basaklanma doneminde yogunluk artisini izleyin.", "Gereksiz ilaclamadan kacinın."],
+    "treatment": ["Faydali bocekler yeterliyse bekle-gor uygulanabilir.", "Ekonomik esik asilmis ise bugdayda ruhsatli secici insektisit kullanin.", "Ayni etken maddeyi arka arkaya kullanmayin."],
+    "prevention": ["Gonullu tahillari temizleyin.", "Asiri azottan kacinın.", "Bolgesel virus risklerini takip edin."],
+    "warning": "Yaprak biti virus tasiyabilir; erken izleme onemlidir."
+  },
+  "Wheat black rust": {
+    "diagnosis": "Sap ve yaprak kilifinda koyu kahverengi-siyah, uzun pustuller gorulur.",
+    "immediate": ["Hastaligin sap ve bayrak yaprak seviyesini kontrol edin.", "Bolgesel kara pas uyarilarini takip edin.", "Gonullu bugdayi temizleyin."],
+    "treatment": ["Erken ve aktif yayilimda ruhsatli fungisit gecikmeden degerlendirilir.", "Bayrak yaprak ve sap korunumu verim icin kritiktir.", "Hassas cesitlerde daha yakin takip gerekir."],
+    "prevention": ["Dayanikli cesit kullanin.", "Barberry/alternatif konukcu ve gonullu tahil yonetimi yapin.", "Sertifikali tohum ve munavebe uygulayin."],
+    "warning": "Kara pas hizli verim kaybina yol acabilir; gec kalmayin."
+  },
+  "Wheat leaf blight": {
+    "diagnosis": "Yapraklarda kahverengi nekrotik lekeler, ilerleyen kuruma ve alt yapraklardan yukariya yayilim gorulur.",
+    "immediate": ["Alt yaprak ve bayrak yaprak riskini kontrol edin.", "Bitki artiklarinin yogun oldugu alanlari not alin.", "Sik ve nemli alanlarda hava akisini iyilestirin."],
+    "treatment": ["Erken ve yaygin bulasmada ruhsatli fungisit ekonomik olarak degerlendirilir.", "Artik yonetimi ve munavebe hastalik basincini dusurur.", "Dengeli besleme ile bitki stresini azaltin."],
+    "prevention": ["Dayanikli/toleransli cesit secin.", "Munavebe yapin.", "Sertifikali tohum kullanin."],
+    "warning": "Yaprak yanikligi farkli etmenlerden kaynaklanabilir; kesin tani onemlidir."
+  },
+  "Wheat mite": {
+    "diagnosis": "Yaprakta gumusi-sarimsi renk, kivrilma ve cok kucuk akarlar gorulebilir.",
+    "immediate": ["Buyutecle yaprak yuzeyini kontrol edin.", "Kuraklik ve toz stresini azaltin.", "Gonullu bugday/ot konukcularini temizleyin."],
+    "treatment": ["Yogunluk yuksekse yerel ruhsatli akarisit/insektisit onerisi alin.", "Stres yonetimi zarar siddetini azaltir.", "Virus tasima ihtimaline karsi bitki belirtilerini izleyin."],
+    "prevention": ["Hasat sonrasi yesil kopruyu azaltin.", "Ekim oncesi gonullu tahillari yok edin.", "Duzenli gozlem yapin."],
+    "warning": "Akarlar cok kucuk oldugu icin fotograf tahmini tek basina yeterli degildir."
+  },
+  "Wheat powdery mildew": {
+    "diagnosis": "Yaprak ve sapta beyaz unumsu tabaka, alt yapraklarda daha yogun belirti gorulur.",
+    "immediate": ["Sik ekim ve asiri azot etkisini kontrol edin.", "Alt yapraklardan ust yapraklara yayilimi izleyin.", "Hava akisini azaltan kosullari not alin."],
+    "treatment": ["Erken yayilimda ve hassas cesitte ruhsatli fungisit kullanimi degerlendirilebilir.", "Azot uygulamasini dengeleyin.", "Siddetli enfekte alt yapraklar yayilim kaynagi olabilir."],
+    "prevention": ["Dayanikli cesit secin.", "Sik ekimden ve asiri azottan kacinın.", "Gonullu bugdayi temizleyin."],
+    "warning": "Kulleme icin gec donem uygulamalar her zaman ekonomik fayda saglamaz."
+  },
+  "Wheat scab": {
+    "diagnosis": "Basakta kismi beyazlama, pembe-turuncu sporlanma ve burusuk dane gorulebilir.",
+    "immediate": ["Basaklanma-ciceklenme donemindeki nemli hava riskini not alin.", "Hasta basaklari ve tarladaki dagilimi kontrol edin.", "Hasat sonrasi dane kalitesini ayri degerlendirin."],
+    "treatment": ["Fungisit zamanlamasi ciceklenme doneminde kritiktir; gec uygulama etkisiz kalabilir.", "Hastalikli urunu saglam urunden ayirin.", "Mikotoksin riski icin laboratuvar analizi dusunun."],
+    "prevention": ["Mısır/bugday artigi yogun alanlarda munavebe ve artik yonetimi yapin.", "Toleransli cesit secin.", "Ciceklenme donemi hastalik risk tahminlerini takip edin."],
+    "warning": "Scab sadece verim degil gida/yem guvenligi sorunudur."
+  },
+  "Wheat Yellow Rust": {
+    "diagnosis": "Yaprak damar boyunca sari-turuncu cizgiler halinde pas pustulleri gorulur.",
+    "immediate": ["Bayrak yapraga ulasmadan yayilimi kontrol edin.", "Serin ve nemli hava devam ediyorsa risk yuksektir.", "Bolgesel uyari ve cesit hassasiyetini kontrol edin."],
+    "treatment": ["Erken aktif enfeksiyonda ruhsatli fungisit verimi koruyabilir.", "Fungisit zamanlamasi gecikirse etki azalir.", "Ayni etki mekanizmasini surekli kullanmayin."],
+    "prevention": ["Dayanikli cesit kullanin.", "Gonullu bugdayi temizleyin.", "Asiri azottan kacinın ve tarlayi duzenli izleyin."],
+    "warning": "Sari pas salgini hizli gelisir; erken tani cok onemlidir."
+  },
+  "Wilt": {
+    "diagnosis": "Solma, sararma, iletim demetinde renk degisimi veya kok curuklugu belirtisi aranir.",
+    "immediate": ["Kok ve govde kesiti kontrol edin.", "Cok hasta bitkileri uzaklastirin.", "Drenaj ve sulama hatalarini duzeltin."],
+    "treatment": ["Solgunluk nedeni fungal, bakteriyel veya kok stresi olabilir; kesin tani onemlidir.", "Hasta bitkiyi iyilestirmek zordur; yayilimi ve stresi azaltin.", "Toprak kaynakli etmenlerde munavebe ve dayanikli cesit gerekir."],
+    "prevention": ["Temiz fide/tohum kullanin.", "Drenaji iyilestirin.", "Munavebe ve toprak hijyeni uygulayin."],
+    "warning": "Solgunluk tek fotografa bakarak kesin etmen adi verilebilecek bir belirti degildir."
+  },
+  "Yellow Rust Sugarcane": {
+    "diagnosis": "Seker kamisi yapraklarinda sari-turuncu pas lekeleri ve erken yaprak yaslanmasi gorulur.",
+    "immediate": ["Yeni yapraklarda yayilimi takip edin.", "Sik dikim ve nemli mikroklimayi azaltin.", "Hastaliksiz dikim materyali kontrolu yapin."],
+    "treatment": ["Dayanikli cesit ana cozumdur.", "Siddetli ve erken bulasmada ruhsatli fungisit icin yerel uzman onerisi alin.", "Bitki stresini azaltin."],
+    "prevention": ["Hastaliksiz set kullanin.", "Dayanikli/toleransli cesit secin.", "Bulasik alandan dikim materyali almayin."],
+    "warning": "Pas belirtileri cesit ve iklime gore hizli degisebilir."
+  },
+  "Bollrot on Cotton": {
+    "diagnosis": "Pamuk kozasinda curume, renk degisimi, kotu koku veya lif kalitesi bozulmasi gorulebilir.",
+    "immediate": ["Curuk kozalarin yayginligini kontrol edin.", "Zararli giris deligi var mi bakin.", "Asiri nem ve sik bitki ortamini azaltin."],
+    "treatment": ["Mevcut curuk koza iyilesmez; saglam kozayi korumaya odaklanin.", "Zararli yaralanmasini azaltmak boll rot riskini dusurur.", "Nemli kosullarda koruyucu fungisit/yerel program icin uzman onerisi alin."],
+    "prevention": ["Dengeli sulama ve gubreleme yapin.", "Bitki sikligini ve hava akisini yonetin.", "Koza zararlilarini erken izleyin."],
+    "warning": "Koza curuklugu birden fazla mantar/bakteri ve zararlıyla iliskili olabilir."
+  },
+  "Bollworm on Cotton": {
+    "diagnosis": "Kozada delik, tarakta dokulme, larva ve diski gorulebilir.",
+    "immediate": ["100 bitkide koza/tarak kontrolu gibi sistemli sayim yapin.", "Yumurta ve kucuk larvalari erken yakalayin.", "Feromon tuzagi kurun."],
+    "treatment": ["Biyolojik mucadele ve faydali bocekleri koruyan uygulamalar onceliklidir.", "Esik asilmis ise pamukta ruhsatli insektisit kullanin.", "Ilaclamayi kucuk larva donemine denk getirin."],
+    "prevention": ["Hasat artigi ve gonullu pamugu temizleyin.", "Tuzak bitki ve munavebe uygulayin.", "Direnc yonetimi icin etken madde rotasyonu yapin."],
+    "warning": "Kozanin icine girmis larva zor kontrol edilir."
+  },
+  "Cotton mealy bug": {
+    "diagnosis": "Bitki uzerinde beyaz pamuksu koloniler, balli madde, kararma ve zayiflama gorulur.",
+    "immediate": ["Kucuk ocaklarda bulasik surgunleri kesin ve imha edin.", "Karinca aktivitesini kontrol edin.", "Yabanci ot konukcularini temizleyin."],
+    "treatment": ["Erken ocak mucadelesi en etkilidir.", "Faydali bocekleri koruyan secici urunler tercih edilir.", "Yogunluk yuksekse pamukta ruhsatli insektisit, iyi kaplama saglanarak uygulanir."],
+    "prevention": ["Temiz fide/tohum ve ekipman kullanin.", "Tarla kenari konukcularini yonetin.", "Asiri azottan kacinın."],
+    "warning": "Unlu bit mumlu yapisi nedeniyle kotu kaplamali ilaclamadan kolay etkilenmez."
+  },
+  "Cotton whitefly": {
+    "diagnosis": "Yaprak altinda beyaz erginler/nimfler, balli madde, kurum ve virus belirtileri gorulebilir.",
+    "immediate": ["Yaprak altlarinda ergin-nimf sayimi yapin.", "Sari yapiskan tuzakla izleme kurun.", "Yabanci ot konukcularini temizleyin."],
+    "treatment": ["Faydalilari koruyan secici urunleri tercih edin.", "Esik asilmis ise pamukta ruhsatli insektisit kullanin.", "Direnc icin ayni etki grubunu arka arkaya kullanmayin."],
+    "prevention": ["Asiri azot ve gereksiz genis etkili ilaclamadan kacinın.", "Ekim-dikim zamanini ve tarla hijyenini iyi planlayin.", "Viruslu bitkileri ve konukcu otlari azaltin."],
+    "warning": "Beyazsinek viral hastaliklari tasiyabilir; sadece yaprak zararini degil vektor riskini de dusunun."
+  },
+  "Maize ear rot": {
+    "diagnosis": "Misir kocaninda kuf, curume, renk degisimi ve dane kalitesinde bozulma gorulur.",
+    "immediate": ["Curuk kocanlari ayirin.", "Hasadi geciktirmeyin.", "Urunu hizli ve dogru kurutun."],
+    "treatment": ["Tarladaki curuk kocan iyilesmez; saglam urunu koruyun.", "Depolamada nemi guvenli seviyeye indirin.", "Yem/gida kullanimi icin mikotoksin analizi degerlendirin."],
+    "prevention": ["Böcek zararini azaltin.", "Dayanikli/toleransli hibrit secin.", "Kurutma ve depolama hijyenine dikkat edin."],
+    "warning": "Kocan curuklugu mikotoksin riski tasiyabilir."
+  },
+  "Maize fall armyworm": {
+    "diagnosis": "Misir gobeginde delikler, testere tozu benzeri diski ve yapraklarda pencere zarari gorulur.",
+    "immediate": ["Bitki gobegini acip larva boyunu kontrol edin.", "Kucuk larva doneminde hizli karar alin.", "Ayni tarlada farkli noktalardan sayim yapin."],
+    "treatment": ["Kucuk larvada biyolojik urunler ve hedefli uygulamalar daha etkilidir.", "Esik asilmis ise misirda ruhsatli insektisit kullanin; gobek bolgesine ulasim onemlidir.", "Faydalilari koruyun ve etken madde rotasyonu yapin."],
+    "prevention": ["Erken ekim, duzenli izleme ve es zamanli ekim uygulayin.", "Tarlada surekli konukcu bitki kalmasini azaltin.", "Tuzak/feromon izleme kullanin."],
+    "warning": "Larva gobegin derinine girdiginde kontrol zorlasir."
+  },
+  "Maize stem borer": {
+    "diagnosis": "Sapta delik, diski, galeri ve kirilma; bazen kocan/sap icinde larva gorulur.",
+    "immediate": ["Saplarda giris deligi ve diski kontrol edin.", "Bulasik saplari isaretleyin.", "Hasat sonrasi sap artigini yonetin."],
+    "treatment": ["Larva sap icine girdikten sonra ilac etkisi zayiftir.", "Erken larva doneminde ruhsatli urun/biolojik mucadele degerlendirilir.", "Artik imhasi populasyonu azaltir."],
+    "prevention": ["Munavebe yapin.", "Dayanikli/toleransli hibrit secin.", "Hasat artigini parcala/gom veya uygun sekilde uzaklastir."],
+    "warning": "Gec donemde gorulen zarar icin kimyasal mucadele genelde sinirli fayda verir."
+  },
+  "Pink bollworm in cotton": {
+    "diagnosis": "Pamuk kozasinda larva, lifte kirlenme, rozet cicek ve tohum zarari gorulebilir.",
+    "immediate": ["Koza orneklemesi yapin.", "Feromon tuzagi ile ergin ucusunu izleyin.", "Bulasik kozalari imha edin."],
+    "treatment": ["Kozaya girmeden onceki donem hedeflenmelidir.", "Esik asilmis ise ruhsatli insektisit ve bolgesel IPM programi uygulanir.", "Hasat sonrasi artik ve koza temizligi zorunludur."],
+    "prevention": ["Erken ve temiz hasat yapin.", "Bulasik koza ve bitki artiklarini yok edin.", "Ekim arasi konukcu koprusunu azaltin."],
+    "warning": "Pembe kurtla mucadelede tek sefer ilaclama yeterli strateji degildir."
+  },
+  "Red cotton bug": {
+    "diagnosis": "Kirmizi renkli bocekler, koza/tohumda emgi zarari ve lif/dane kalitesi kaybi gorulebilir.",
+    "immediate": ["Tarla kenari ve koza cevresinde yogunlugu kontrol edin.", "Bulasik bitki artiklari ve yabanci otlari temizleyin.", "Kucuk alanda mekanik toplama yapilabilir."],
+    "treatment": ["Yogunluk ekonomik zarar olusturuyorsa pamukta ruhsatli insektisit kullanilir.", "Faydali bocek ve polinator riskini dusunerek secici uygulama yapin.", "Hasat sonrasi artik yonetimi uygulayin."],
+    "prevention": ["Tarla hijyeni saglayin.", "Alternatif konukcu otlari azaltin.", "Düzenli saha sayimi yapin."],
+    "warning": "Gorunur birey sayisi her zaman ekonomik zarar anlamina gelmez; sayim gerekir."
+  },
+  "Thrips on Cotton": {
+    "diagnosis": "Genç pamuk yapraklarinda gumusi leke, kivrilma, bronzlasma ve gelisme geriligi gorulur.",
+    "immediate": ["Genç yapraklarin ic kisimlarini kontrol edin.", "Bitki cikis sonrasi erken donemde yogunlugu izleyin.", "Kuraklik/stres kosullarini azaltin."],
+    "treatment": ["Erken donem siddetli zararda ruhsatli secici insektisit kullanilabilir.", "Faydalilari koruyun.", "Bitki hizla buyuyorsa hafif zarar tolere edilebilir."],
+    "prevention": ["Saglikli cikis icin iyi tohum yatagi hazirlayin.", "Stres ve yabanci otlari azaltin.", "Erken donem duzenli kontrol yapin."],
+    "warning": "Trips zarari genc bitkide daha kritiktir; gec donemde ayni belirti daha az onemli olabilir."
+  }
+}
